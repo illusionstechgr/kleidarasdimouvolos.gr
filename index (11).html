@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Κλειδαράδικο Δήμου Βόλος</title>
+<meta name="claude:search" content="A bilingual Greek and English website for a 24/7 locksmith shop in Volos, Greece. Visitors browse services, car keys and remotes made with Xhorse equipment, a filterable keychain collection, customer reviews and contact details. Bold crimson and charcoal design with scroll animations, like a modern local business landing page.">
+<meta name="description" content="Κλειδαράδικο Δήμου Γιώργος, Βόλος – 24/7 κλειδαράς, κλειδιά αυτοκινήτου Xhorse, immobilizer, μπρελόκ.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8102e'/%3E%3Ccircle cx='22' cy='32' r='11' fill='none' stroke='%23ffd23f' stroke-width='6'/%3E%3Cpath d='M33 32h22v7h-5v-4h-4v6h-5v-6h-8z' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@500;700;800;900&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:#c8102e;--red2:#9e0b23;--gold:#ffd23f;--bg:light-dark(#ffffff,#121317);--soft:light-dark(#f4f4f6,#1b1d23);--ink:light-dark(#16181d,#f1f1f3);--mute:light-dark(#5a5f6b,#a9adb8);--line:light-dark(#e3e4e8,#2b2e36);--card:light-dark(#fff,#1e2027);--char:#16181d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Commissioner,system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:800}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+section{padding:clamp(64px,9vw,110px) 0}
+.lead{color:var(--mute);max-width:62ch;font-size:17px;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 16px Manrope,sans-serif;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn.gold{background:var(--gold);color:#16181d;box-shadow:0 10px 30px -10px #ffd23f99}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 10px 30px -10px #c8102e88}
+.btn.ghost{background:#ffffff1a;color:#fff;border:1.5px solid #ffffff55}
+.rv{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+#top.solid{background:color-mix(in srgb,var(--char) 92%,transparent);backdrop-filter:blur(10px);box-shadow:0 6px 24px #0005}
+#top .wrap{display:flex;align-items:center;gap:18px;height:72px;color:#fff}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px Commissioner,sans-serif;line-height:1.1}
+.logo small{display:block;font:600 12px Manrope,sans-serif;opacity:.75}
+.logo svg{width:40px;height:40px;flex:none}
+#top nav{margin-left:auto;display:flex;gap:4px}
+#top nav a{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;opacity:.9}
+#top nav a:hover{background:#ffffff1a;opacity:1}
+.lang{display:flex;background:#ffffff1a;border-radius:999px;padding:4px}
+.lang button{border:0;background:none;color:#fff;font:700 13px Manrope,sans-serif;min-width:44px;height:36px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:#16181d}
+#menuBtn{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+@media(max-width:940px){#top nav{position:fixed;inset:72px 0 auto;flex-direction:column;background:var(--char);padding:12px 16px 20px;transform:translateY(-130%);transition:transform .35s}#top nav.open{transform:none}#top nav a{padding:14px}#menuBtn{display:block}.lang{margin-left:auto}#top .callTop{display:none}}
+</style>
+<header id="top"><div class="wrap">
+  <a class="logo" href="#home" aria-label="Home">
+    <svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#c8102e"/><circle cx="22" cy="32" r="11" fill="none" stroke="#ffd23f" stroke-width="6"/><path d="M33 32h22v7h-5v-4h-4v6h-5v-6h-8z" fill="#ffd23f"/></svg>
+    <span data-t="brand">Κλειδαράδικο Δήμου<small>Βόλος · 24/7</small></span>
+  </a>
+  <nav id="nav">
+    <a href="#services" data-t="n1">Υπηρεσίες</a>
+    <a href="#xhorse" data-t="n2">Κλειδιά αυτοκινήτου</a>
+    <a href="#keychains" data-t="n3">Μπρελόκ</a>
+    <a href="#reviews" data-t="n4">Κριτικές</a>
+    <a href="#contact" data-t="n5">Επικοινωνία</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button id="lgEl" aria-pressed="true">ΕΛ</button><button id="lgEn" aria-pressed="false">EN</button></div>
+  <a class="btn gold callTop" href="tel:+306981195388">☎ 24/7</a>
+  <button id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<style>
+#home{position:relative;min-height:100svh;display:flex;align-items:center;padding:110px 0 70px;background:radial-gradient(circle at 78% 40%,#e3173a 0,#c8102e 32%,#8a0a1f 75%);color:#fff;overflow:hidden}
+#home .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;width:100%}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#0003;border:1px solid #ffffff33;padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px}
+.pill i{width:9px;height:9px;border-radius:50%;background:#3ef07a;box-shadow:0 0 0 0 #3ef07a;animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px #3ef07a00}100%{box-shadow:0 0 0 0 #3ef07a00}}
+#home h1{font-size:clamp(38px,6vw,72px);font-weight:900;margin:20px 0 0;letter-spacing:-.01em}
+#home h1 span{color:var(--gold)}
+#home p{font-size:18px;max-width:52ch;opacity:.92;margin:18px 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{background:#ffffff14;border:1px solid #ffffff2a;padding:8px 14px;border-radius:12px;font-size:14px;font-weight:600}
+.art{position:relative;aspect-ratio:1;max-width:560px;justify-self:center;width:100%}
+.art svg{width:100%;height:100%;overflow:visible}
+.float{animation:fl 6s ease-in-out infinite;transform-origin:center}
+.float2{animation:fl 7s ease-in-out -2s infinite}
+.spin{animation:sp 40s linear infinite;transform-origin:280px 280px}
+@keyframes fl{50%{transform:translateY(-16px) rotate(2deg)}}
+@keyframes sp{to{transform:rotate(360deg)}}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:70px;fill:var(--bg)}
+@media(max-width:860px){#home .wrap{grid-template-columns:1fr}.art{max-width:400px;order:-1;margin-top:10px}}
+</style>
+<section id="home">
+  <div class="wrap">
+    <div class="rv">
+      <span class="pill"><i></i><span data-t="h0">Διαθέσιμοι τώρα · 24 ώρες, 7 μέρες</span></span>
+      <h1 data-t="h1">Κλειδαράς στον Βόλο.<br><span>Γρήγορα, σωστά, χωρίς ζημιές.</span></h1>
+      <p data-t="h2">Κλειδιά αυτοκινήτου και immobilizer με εξοπλισμό Xhorse, αντίγραφα κλειδιών κάθε τύπου, επισκευές κλειδαριών και θωρακισμένων θυρών, και άνοιγμα αυτοκινήτων σε έκτακτη ανάγκη.</p>
+      <div class="ctas">
+        <a class="btn gold" href="tel:+306981195388">☎ <span data-t="c1">Έκτακτη ανάγκη 698 119 5388</span></a>
+        <a class="btn ghost" href="#xhorse" data-t="c2">Δείτε τα κλειδιά αυτοκινήτου</a>
+      </div>
+      <div class="chips"><span data-t="k1">Immobilizer</span><span data-t="k2">Smart keys</span><span data-t="k3">Θωρακισμένες πόρτες</span><span data-t="k4">Αντικλείδια</span></div>
+    </div>
+    <div class="art rv" aria-hidden="true">
+      <svg viewBox="0 0 560 560">
+        <g class="spin" opacity=".18"><circle cx="280" cy="280" r="250" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 14"/><circle cx="280" cy="280" r="200" fill="none" stroke="#ffd23f" stroke-width="1.5" stroke-dasharray="2 10"/></g>
+        <circle cx="280" cy="280" r="165" fill="#ffffff10"/>
+        <g class="float">
+          <!-- smart car key -->
+          <rect x="150" y="150" width="170" height="270" rx="70" fill="#1b1d23" stroke="#3a3d47" stroke-width="3"/>
+          <rect x="166" y="168" width="138" height="234" rx="58" fill="#25282f"/>
+          <circle cx="235" cy="230" r="26" fill="#30343d" stroke="#ffd23f" stroke-width="2"/>
+          <path d="M224 230h22M235 219v22" stroke="#ffd23f" stroke-width="3" stroke-linecap="round" transform="rotate(45 235 230)"/>
+          <circle cx="235" cy="295" r="26" fill="#30343d" stroke="#ffd23f" stroke-width="2"/>
+          <path d="M226 295h18l-6-6M244 295l-6 6" stroke="#ffd23f" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="235" cy="360" r="22" fill="#c8102e"/><text x="235" y="366" font-size="15" font-weight="800" text-anchor="middle" fill="#fff" font-family="Commissioner">SOS</text>
+          <rect x="215" y="128" width="40" height="34" rx="10" fill="#1b1d23" stroke="#3a3d47" stroke-width="3"/>
+          <circle cx="235" cy="118" r="22" fill="none" stroke="#d9dbe0" stroke-width="7"/>
+          <circle cx="306" cy="190" r="6" fill="#3ef07a"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+        </g>
+        <g class="float2">
+          <!-- brass key -->
+          <g transform="translate(330 250) rotate(-28)">
+            <circle cx="0" cy="0" r="48" fill="#ffd23f"/><circle cx="0" cy="0" r="20" fill="#c8102e"/>
+            <rect x="40" y="-11" width="170" height="22" rx="4" fill="#ffd23f"/>
+            <path d="M150 11h12v20h-12zM178 11h12v28h-12zM120 11h12v14h-12z" fill="#ffd23f"/>
+            <rect x="60" y="-4" width="140" height="4" fill="#e6b92c"/>
+          </g>
+        </g>
+        <g class="float" style="animation-delay:-3s">
+          <!-- signal waves -->
+          <path d="M330 140a40 40 0 0 1 40 40M330 115a65 65 0 0 1 65 65M330 90a90 90 0 0 1 90 90" fill="none" stroke="#ffd23f" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 40c240 40 480 40 720 10s480-40 720 0v20H0z"/></svg>
+</section>
+
+<style>
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:44px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s}
+.svc:hover{transform:translateY(-8px);box-shadow:0 24px 50px -20px #c8102e55;border-color:#c8102e66}
+.svc .ic{width:60px;height:60px;border-radius:18px;background:var(--red);display:grid;place-items:center;transition:transform .4s}
+.svc:hover .ic{transform:rotate(-8deg) scale(1.1)}
+.svc .ic svg{width:32px;height:32px;stroke:var(--gold);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:21px;margin:20px 0 8px}
+.svc p{margin:0;color:var(--mute);font-size:15.5px}
+.svc::after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:var(--red);opacity:.06;right:-50px;bottom:-60px;transition:transform .5s}
+.svc:hover::after{transform:scale(1.8)}
+</style>
+<section id="services"><div class="wrap">
+  <div class="rv"><h2 data-t="s0">Τι κάνουμε</h2><p class="lead" data-t="s0b">Από το αντικλείδι του σπιτιού μέχρι το έξυπνο κλειδί του αυτοκινήτου σας — στο κατάστημα ή όπου βρίσκεστε.</p></div>
+  <div class="grid4" id="svcGrid"></div>
+</div></section>
+
+<style>
+#xhorse{background:var(--char);color:#fff;position:relative;overflow:hidden}
+#xhorse .lead{color:#c4c7cf}
+.xh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.badge{display:inline-flex;gap:10px;align-items:center;background:var(--gold);color:#16181d;font-weight:800;padding:8px 16px;border-radius:999px;font-size:14px;margin-bottom:18px}
+.steps{display:grid;gap:14px;margin-top:30px}
+.step{display:flex;gap:16px;align-items:flex-start;background:#ffffff0d;border:1px solid #ffffff1a;border-radius:18px;padding:18px;transition:background .3s,transform .3s}
+.step:hover{background:#ffffff17;transform:translateX(6px)}
+.step b{flex:none;width:40px;height:40px;border-radius:12px;background:var(--red);display:grid;place-items:center;font:800 18px Commissioner}
+.step h3{font-size:18px;margin:2px 0 4px}.step p{margin:0;color:#c4c7cf;font-size:15px}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.kcard{background:linear-gradient(160deg,#262932,#1b1d23);border:1px solid #ffffff1a;border-radius:22px;padding:22px;text-align:center;transition:transform .4s,border-color .4s}
+.kcard:hover{transform:translateY(-8px) rotate(-1deg);border-color:var(--gold)}
+.kcard svg{width:100%;max-width:120px;height:120px}
+.kcard h3{font-size:17px;margin:10px 0 4px}.kcard p{margin:0;font-size:14px;color:#a9adb8}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.brands span{border:1px solid #ffffff2a;border-radius:10px;padding:7px 13px;font-size:14px;font-weight:600;color:#e2e4e9}
+.note{font-size:13px;color:#a9adb8;margin-top:12px}
+@media(max-width:860px){.xh{grid-template-columns:1fr}}
+</style>
+<section id="xhorse"><div class="wrap">
+  <div class="xh">
+    <div class="rv">
+      <span class="badge">⚙ Xhorse</span>
+      <h2 data-t="x0">Κλειδιά αυτοκινήτου με εξοπλισμό Xhorse</h2>
+      <p class="lead" data-t="x1">Χρησιμοποιούμε επαγγελματικό εξοπλισμό Xhorse για κοπή κλειδιών, προγραμματισμό τηλεχειριστηρίων, chip και immobilizer. Αυτό σημαίνει ακρίβεια εργοστασίου, χωρίς αναμονή για ανταλλακτικά από την αντιπροσωπεία.</p>
+      <div class="steps" id="steps"></div>
+    </div>
+    <div class="keys rv" id="keys"></div>
+  </div>
+  <div class="rv">
+    <div class="brands" id="brands"></div>
+    <p class="note" data-t="x2">Η συμβατότητα εξαρτάται από μοντέλο και χρονιά — στείλτε μας μάρκα, μοντέλο και έτος για επιβεβαίωση.</p>
+  </div>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.filters button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-height:44px;padding:0 18px;border-radius:999px;font:700 15px Manrope,sans-serif;cursor:pointer;transition:all .25s}
+.filters button:hover{border-color:var(--red)}
+.filters button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;margin-top:28px}
+.kc{background:var(--soft);border-radius:22px;padding:16px;cursor:pointer;border:0;text-align:left;color:var(--ink);font:inherit;transition:transform .35s,box-shadow .35s;animation:pop .5s both}
+.kc:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 20px 40px -18px #0006}
+.kc .pic{aspect-ratio:1;border-radius:16px;display:grid;place-items:center;overflow:hidden}
+.kc svg{width:78%;height:78%;transform-origin:50% 8%;transition:transform .6s}
+.kc:hover svg{animation:swing 1.2s ease-in-out}
+@keyframes swing{20%{transform:rotate(12deg)}45%{transform:rotate(-9deg)}70%{transform:rotate(5deg)}100%{transform:rotate(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.85)}}
+.kc h3{font-size:17px;margin:14px 4px 2px}.kc small{color:var(--mute);margin-left:4px;font-size:14px}
+.sample{font-size:13px;color:var(--mute);margin-top:16px}
+dialog{border:0;border-radius:26px;padding:0;max-width:min(440px,92vw);background:var(--card);color:var(--ink);box-shadow:0 40px 80px #0008}
+dialog::backdrop{background:#000a;backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .35s both}
+.dlg .pic{aspect-ratio:1.2;display:grid;place-items:center}.dlg .pic svg{width:55%;height:80%}
+.dlg div.body{padding:22px 26px 26px}.dlg h3{font-size:24px}.dlg p{color:var(--mute);margin:8px 0 18px}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#0004;color:#fff;font-size:22px;cursor:pointer}
+</style>
+<section id="keychains"><div class="wrap">
+  <div class="rv"><h2 data-t="g0">Η συλλογή μας με μπρελόκ</h2><p class="lead" data-t="g1">Δερμάτινα, μεταλλικά, για αυτοκίνητο ή για δώρο. Περάστε από το κατάστημα να τα δείτε από κοντά — μπορούμε να περάσουμε και το κλειδί σας στο καινούργιο μπρελόκ επί τόπου.</p></div>
+  <div class="filters" id="filters"></div>
+  <div class="gal" id="gal"></div>
+  <p class="sample" data-t="g2">Οι εικόνες είναι ενδεικτικές — θα αντικατασταθούν με φωτογραφίες από τη δική σας συλλογή.</p>
+</div></section>
+<dialog id="dlg" class="dlg"><button class="x" id="dx" aria-label="Close">×</button><div class="pic" id="dpic"></div><div class="body"><h3 id="dt"></h3><p id="dd"></p><a class="btn red" href="tel:+302421049599">☎ <span data-t="g3">Ρωτήστε για διαθεσιμότητα</span></a></div></dialog>
+
+<style>
+#why{background:var(--soft)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:40px}
+.why div{padding:26px;border-radius:22px;background:var(--card);border-top:4px solid var(--red);transition:transform .3s}
+.why div:hover{transform:translateY(-6px)}
+.why strong{display:block;font:800 30px Commissioner;color:var(--red);margin-bottom:6px}
+.why h3{font-size:19px;margin-bottom:6px}.why p{margin:0;color:var(--mute);font-size:15px}
+</style>
+<section id="why"><div class="wrap">
+  <div class="rv"><h2 data-t="w0">Γιατί να μας επιλέξετε</h2></div>
+  <div class="why" id="whyG"></div>
+</div></section>
+
+<style>
+.rgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:40px;align-items:start;margin-top:40px}
+.rbox{background:var(--red);color:#fff;border-radius:26px;padding:32px;position:sticky;top:96px}
+.rbox .stars{font-size:30px;color:var(--gold);letter-spacing:4px}
+.rbox h3{font-size:26px;margin:10px 0}
+.rbox p{opacity:.9;margin:0 0 22px}
+.rbox .btn{width:100%;justify-content:center;margin-top:10px}
+.rlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;transition:transform .3s,box-shadow .3s}
+.rc:hover{transform:translateY(-5px);box-shadow:0 18px 40px -20px #0005}
+.rc .stars{color:#f2b400;letter-spacing:2px}
+.rc p{margin:10px 0 16px;font-size:16px}
+.who{display:flex;gap:12px;align-items:center}
+.who i{width:42px;height:42px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--red)}
+.who small{display:block;color:var(--mute)}
+@media(max-width:860px){.rgrid{grid-template-columns:1fr}.rbox{position:static}}
+</style>
+<section id="reviews"><div class="wrap">
+  <div class="rv"><h2 data-t="r0">Τι λένε οι πελάτες μας</h2><p class="lead" data-t="r1">Η γνώμη σας μας βοηθάει να γινόμαστε καλύτεροι. Αν σας εξυπηρετήσαμε, αφήστε μας μια κριτική!</p></div>
+  <div class="rgrid">
+    <div class="rbox rv">
+      <div class="stars">★★★★★</div>
+      <h3 data-t="r2">Αφήστε την κριτική σας</h3>
+      <p data-t="r3">Λίγα λόγια για την εμπειρία σας βοηθούν άλλους στον Βόλο να βρουν αξιόπιστο κλειδαρά.</p>
+      <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=%CE%9A%CE%BB%CE%B5%CE%B9%CE%B4%CE%B1%CF%81%CE%AC%CE%B4%CE%B9%CE%BA%CE%BF+%CE%94%CE%AE%CE%BC%CE%BF%CF%85+%CE%91%CE%BD%CE%B1%CE%BB%CE%AE%CF%88%CE%B5%CF%89%CF%82+64%CE%92+%CE%92%CF%8C%CE%BB%CE%BF%CF%82" target="_blank" rel="noopener" data-t="r4">Κριτική στο Google</a>
+      <a class="btn ghost" href="https://www.facebook.com/profile.php?id=100006309857705" target="_blank" rel="noopener" data-t="r5">Κριτική στο Facebook</a>
+    </div>
+    <div>
+      <div class="rlist" id="rlist"></div>
+      <p class="sample" data-t="r6">Θέσεις για κριτικές — εδώ μπαίνουν οι πραγματικές κριτικές των πελατών σας από Google ή Facebook.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#contact{background:linear-gradient(135deg,#c8102e,#8a0a1f);color:#fff}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:40px}
+.cc{display:block;text-decoration:none;background:#ffffff14;border:1px solid #ffffff2a;border-radius:22px;padding:26px;transition:transform .3s,background .3s}
+.cc:hover{transform:translateY(-6px);background:#ffffff22}
+.cc span{display:block;font-size:14px;opacity:.8;font-weight:600}
+.cc strong{display:block;font:800 24px Commissioner;margin:6px 0 4px}
+.cc small{opacity:.85}
+#contact .lead{color:#ffe3e7}
+</style>
+<section id="contact"><div class="wrap">
+  <div class="rv"><h2 data-t="ct0">Κλειδωθήκατε έξω; Καλέστε μας.</h2><p class="lead" data-t="ct1">Απαντάμε όλο το 24ωρο, κάθε μέρα. Για καινούργιο κλειδί αυτοκινήτου πείτε μας μάρκα, μοντέλο και χρονιά.</p></div>
+  <div class="cg rv">
+    <a class="cc" href="tel:+306981195388"><span data-t="ct2">Γραμμή άμεσης ανάγκης 24/7</span><strong>698 119 5388</strong><small data-t="ct3">Κινητό · πατήστε για κλήση</small></a>
+    <a class="cc" href="tel:+302421049599"><span data-t="ct4">Κατάστημα</span><strong>24210 49599</strong><small data-t="ct5">Σταθερό</small></a>
+    <a class="cc" href="https://www.google.com/maps/search/?api=1&query=%CE%91%CE%BD%CE%B1%CE%BB%CE%AE%CF%88%CE%B5%CF%89%CF%82+64%CE%92+%CE%92%CF%8C%CE%BB%CE%BF%CF%82" target="_blank" rel="noopener"><span data-t="ct6">Διεύθυνση</span><strong data-t="ct7">Αναλήψεως 64Β</strong><small data-t="ct8">Βόλος, Μαγνησία · Οδηγίες χάρτη →</small></a>
+    <a class="cc" href="https://www.facebook.com/profile.php?id=100006309857705" target="_blank" rel="noopener"><span>Facebook</span><strong data-t="ct9">Γιώργος Δήμου</strong><small data-t="ct10">Νέα, δουλειές & προσφορές →</small></a>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--char);color:#c4c7cf;padding:44px 0 90px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer .logo{color:#fff}
+footer a.pw{color:var(--gold);font-weight:700;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .25s}
+footer a.pw:hover{border-color:var(--gold)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 12px 30px #c8102e88;animation:ring 2.4s infinite}
+.fab svg{width:28px;height:28px;fill:#fff}
+@keyframes ring{0%,100%{box-shadow:0 0 0 0 #c8102eaa}60%{box-shadow:0 0 0 18px #c8102e00}}
+</style>
+<footer><div class="wrap">
+  <a class="logo" href="#home"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#c8102e"/><circle cx="22" cy="32" r="11" fill="none" stroke="#ffd23f" stroke-width="6"/><path d="M33 32h22v7h-5v-4h-4v6h-5v-6h-8z" fill="#ffd23f"/></svg><span data-t="brand2">Κλειδαράδικο Δήμου Γιώργος</span></a>
+  <div>© <span id="yr"></span> kleidarasdimouvolos.gr · <span data-t="pw">Website powered by</span> <a class="pw" href="https://kl666v.github.io/illusions.tech/" target="_blank" rel="noopener">Illusions Tech</a></div>
+</div></footer>
+<a class="fab" href="tel:+306981195388" aria-label="Call 24/7"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
+
+<script>
+{
+const T={
+el:{brand:'Κλειδαράδικο Δήμου<small>Βόλος · 24/7</small>',n1:'Υπηρεσίες',n2:'Κλειδιά αυτοκινήτου',n3:'Μπρελόκ',n4:'Κριτικές',n5:'Επικοινωνία'},
+en:{brand:'Dimou Locksmith<small>Volos · 24/7</small>',brand2:'Dimou Giorgos Locksmith',n1:'Services',n2:'Car keys',n3:'Keychains',n4:'Reviews',n5:'Contact',
+h0:'Available now · 24 hours, 7 days',h1:'Locksmith in Volos.<br><span>Fast, precise, no damage.</span>',h2:'Car keys and immobilizers made with Xhorse equipment, copies of every key type, lock and armored door repairs, and emergency car opening.',c1:'Emergency 698 119 5388',c2:'See our car keys',k1:'Immobilizer',k2:'Smart keys',k3:'Armored doors',k4:'Key copies',
+s0:'What we do',s0b:'From your spare house key to your car\'s smart key — in the shop or wherever you are.',
+x0:'Car keys made with Xhorse equipment',x1:'We use professional Xhorse equipment to cut keys and program remotes, chips and immobilizers. That means factory-level precision, without waiting on the dealership for parts.',x2:'Compatibility depends on model and year — send us make, model and year to confirm.',
+g0:'Our keychain collection',g1:'Leather, metal, car-branded or gift-ready. Drop by the shop to see them in person — we can move your keys onto your new keychain on the spot.',g2:'Images are illustrations — they will be replaced with photos of your own collection.',g3:'Ask about availability',
+w0:'Why choose us',r0:'What our customers say',r1:'Your feedback helps us get better. If we helped you, please leave us a review!',r2:'Leave your review',r3:'A few words about your experience help others in Volos find a locksmith they can trust.',r4:'Review on Google',r5:'Review on Facebook',r6:'Review placeholders — your customers\' real Google or Facebook reviews go here.',
+ct0:'Locked out? Call us.',ct1:'We answer around the clock, every day. For a new car key, tell us the make, model and year.',ct2:'24/7 emergency line',ct3:'Mobile · tap to call',ct4:'Shop',ct5:'Landline',ct6:'Address',ct7:'Analipseos 64B',ct8:'Volos, Magnesia · Map directions →',ct9:'Giorgos Dimou',ct10:'News, work & offers →',pw:'Website powered by'}
+};
+const svc=[
+ {i:'<rect x="4" y="9" width="16" height="11" rx="3"/><path d="M8 9V6a4 4 0 0 1 8 0v3M12 13v3"/>',el:['Κλειδιά Immobilizer','Αντιγραφή και κατασκευή κλειδιών με chip, προγραμματισμός immobilizer και τηλεχειριστηρίων.'],en:['Immobilizer keys','Copying and making chip keys, programming immobilizers and remotes.']},
+ {i:'<circle cx="8" cy="12" r="4"/><path d="M12 12h9v3h-2v-2h-2v3h-2v-3h-3"/>',el:['Κλειδιά όλων των τύπων','Αντικλείδια σπιτιού, γραφείου, κλειδαριών ασφαλείας και αυτοκινήτου, με ακρίβεια.'],en:['Keys of every type','Accurate copies for home, office, security locks and cars.']},
+ {i:'<rect x="5" y="3" width="14" height="18" rx="1"/><circle cx="15" cy="12" r="1.2"/><path d="M9 7h2M9 17h2"/>',el:['Επισκευή θυρών','Επισκευή και αλλαγή κλειδαριών, θωρακισμένες πόρτες, αλλαγή κυλίνδρων.'],en:['Door repair','Lock repair and replacement, armored doors, cylinder changes.']},
+ {i:'<path d="M3 16l2-6h14l2 6v3H3z"/><circle cx="7.5" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/><path d="M12 3v4M9 5l3 2 3-2"/>',el:['Άνοιγμα αυτοκινήτων','Κλειδιά μέσα ή χαμένα; Ανοίγουμε το όχημα χωρίς ζημιά, με ειδικά εργαλεία.'],en:['Car opening','Keys locked in or lost? We open your vehicle without damage, using specialist tools.']}
+];
+const steps=[
+ {el:['Αντίγραφο ή νέο κλειδί','Ακόμα κι αν έχετε χάσει όλα τα κλειδιά σας, για πολλά μοντέλα.'],en:['Copy or brand-new key','Even if every key is lost, for many models.']},
+ {el:['Κοπή & προγραμματισμός','Κοπή λάμας και προγραμματισμός chip / τηλεχειριστηρίου με Xhorse.'],en:['Cut & program','Blade cutting and chip / remote programming with Xhorse.']},
+ {el:['Έλεγχος & παράδοση','Δοκιμάζουμε μίζα, κλείδωμα και τηλεχειρισμό πριν φύγετε.'],en:['Test & hand over','We test ignition, locking and remote before you leave.']}
+];
+const keyArt={
+ flip:'<svg viewBox="0 0 120 120"><rect x="30" y="40" width="44" height="66" rx="16" fill="#30343d" stroke="#ffd23f" stroke-width="2"/><rect x="40" y="14" width="10" height="34" rx="3" fill="#d9dbe0"/><path d="M42 20h6M42 28h6" stroke="#9aa0ab" stroke-width="2"/><circle cx="52" cy="62" r="6" fill="#c8102e"/><circle cx="52" cy="80" r="6" fill="#555b66"/><circle cx="52" cy="96" r="4" fill="#555b66"/></svg>',
+ smart:'<svg viewBox="0 0 120 120"><rect x="28" y="22" width="64" height="80" rx="28" fill="#30343d" stroke="#ffd23f" stroke-width="2"/><circle cx="60" cy="48" r="9" fill="#555b66"/><circle cx="60" cy="76" r="9" fill="#c8102e"/><path d="M84 18a14 14 0 0 1 14 14M84 8a24 24 0 0 1 24 24" stroke="#ffd23f" stroke-width="3" fill="none" stroke-linecap="round"/></svg>',
+ chip:'<svg viewBox="0 0 120 120"><rect x="24" y="30" width="34" height="50" rx="10" fill="#30343d" stroke="#ffd23f" stroke-width="2"/><rect x="56" y="48" width="48" height="12" rx="2" fill="#d9dbe0"/><path d="M70 60v6h6v-6M86 60v8h6v-8" fill="#d9dbe0"/><rect x="33" y="44" width="16" height="16" rx="2" fill="#ffd23f"/><path d="M36 44v-4M41 44v-4M46 44v-4M36 64v-4M41 64v-4M46 64v-4" stroke="#ffd23f" stroke-width="2"/></svg>',
+ remote:'<svg viewBox="0 0 120 120"><rect x="36" y="16" width="48" height="88" rx="18" fill="#30343d" stroke="#ffd23f" stroke-width="2"/><rect x="48" y="32" width="24" height="16" rx="5" fill="#555b66"/><rect x="48" y="54" width="24" height="16" rx="5" fill="#555b66"/><rect x="48" y="76" width="24" height="16" rx="5" fill="#c8102e"/></svg>'
+};
+const kinds=[
+ {a:'flip',el:['Αναδιπλούμενα κλειδιά','Flip keys με τηλεχειρισμό'],en:['Flip keys','Folding remote keys']},
+ {a:'smart',el:['Smart / keyless','Κλειδιά χωρίς επαφή'],en:['Smart / keyless','Proximity keys']},
+ {a:'chip',el:['Κλειδιά με chip','Transponder & immobilizer'],en:['Chip keys','Transponder & immobilizer']},
+ {a:'remote',el:['Τηλεχειριστήρια','Αντικατάσταση & κελύφη'],en:['Remotes','Replacements & shells']}
+];
+const brands=['Toyota','Volkswagen','Opel','Peugeot','Citroën','Renault','Fiat','Ford','Hyundai','Kia','Nissan','Seat','Skoda','Suzuki','Honda','Mercedes-Benz','BMW','Audi'];
+const cats={all:['Όλα','All'],leather:['Δερμάτινα','Leather'],metal:['Μεταλλικά','Metal'],car:['Αυτοκινήτου','Car'],gift:['Για δώρο','Gifts']};
+const kc=[
+ {c:'leather',s:'tag',col:'#7a4a2b',bg:'#f3e6da',el:['Δερμάτινο ταμπελάκι','Γνήσιο δέρμα, ραμμένο στο χέρι.'],en:['Leather tag','Genuine leather, hand-stitched.']},
+ {c:'metal',s:'circle',col:'#9aa0ab',bg:'#e7e9ee',el:['Ατσάλινος δίσκος','Ανοξείδωτο ατσάλι, βαρύ και ανθεκτικό.'],en:['Steel disc','Stainless steel, solid and durable.']},
+ {c:'car',s:'car',col:'#c8102e',bg:'#fde3e7',el:['Αυτοκινητάκι','Για τους λάτρεις του αυτοκινήτου.'],en:['Little car','For car lovers.']},
+ {c:'gift',s:'heart',col:'#e0457b',bg:'#fde4ee',el:['Καρδιά','Ιδανικό δώρο για αγαπημένο πρόσωπο.'],en:['Heart','A lovely gift for someone special.']},
+ {c:'metal',s:'opener',col:'#6b7280',bg:'#e5e7eb',el:['Ανοιχτήρι','Μπρελόκ και ανοιχτήρι μαζί.'],en:['Bottle opener','Keychain and opener in one.']},
+ {c:'leather',s:'loop',col:'#1f2937',bg:'#e5e7eb',el:['Δερμάτινο θηλιά αυτοκινήτου','Κομψό, για κλειδιά αυτοκινήτου.'],en:['Leather car loop','Sleek, made for car keys.']},
+ {c:'gift',s:'star',col:'#f2b400',bg:'#fff4cc',el:['Αστέρι','Χαρούμενο και φωτεινό.'],en:['Star','Bright and cheerful.']},
+ {c:'car',s:'wheel',col:'#16181d',bg:'#e7e9ee',el:['Τιμόνι','Μεταλλικό τιμόνι αυτοκινήτου.'],en:['Steering wheel','Metal steering-wheel charm.']},
+ {c:'gift',s:'anchor',col:'#1d4ed8',bg:'#dbe6ff',el:['Άγκυρα Βόλου','Για τους λάτρεις της θάλασσας.'],en:['Volos anchor','For lovers of the sea.']},
+ {c:'metal',s:'carabiner',col:'#0f766e',bg:'#d6f3ef',el:['Καραμπίνερ','Για ζώνη ή τσάντα.'],en:['Carabiner','Clips to a belt or bag.']}
+];
+const shape={
+ tag:c=>`<rect x="30" y="42" width="40" height="52" rx="8" fill="${c}"/><path d="M34 48h32M34 88h32" stroke="#fff6" stroke-dasharray="3 3"/>`,
+ circle:c=>`<circle cx="50" cy="68" r="24" fill="${c}"/><circle cx="50" cy="68" r="17" fill="none" stroke="#fff7" stroke-width="2"/>`,
+ car:c=>`<path d="M22 78l6-14h44l6 14v8H22z" fill="${c}"/><path d="M32 64l6-10h24l6 10z" fill="${c}" opacity=".8"/><circle cx="34" cy="86" r="6" fill="#222"/><circle cx="66" cy="86" r="6" fill="#222"/>`,
+ heart:c=>`<path d="M50 92C20 72 24 50 38 50c6 0 10 4 12 8 2-4 6-8 12-8 14 0 18 22-12 42z" fill="${c}"/>`,
+ opener:c=>`<rect x="36" y="42" width="28" height="56" rx="12" fill="${c}"/><circle cx="50" cy="78" r="8" fill="#fff"/>`,
+ loop:c=>`<path d="M40 42h20v40a10 10 0 0 1-20 0z" fill="${c}"/><rect x="40" y="70" width="20" height="8" fill="#c9a227"/>`,
+ star:c=>`<path d="M50 44l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="${c}"/>`,
+ wheel:c=>`<circle cx="50" cy="70" r="22" fill="none" stroke="${c}" stroke-width="7"/><circle cx="50" cy="70" r="6" fill="${c}"/><path d="M50 70v22M50 70l-20-8M50 70l20-8" stroke="${c}" stroke-width="5"/>`,
+ anchor:c=>`<path d="M50 50v40M38 60h24M28 78a22 18 0 0 0 44 0" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round"/><circle cx="50" cy="48" r="5" fill="none" stroke="${c}" stroke-width="4"/>`,
+ carabiner:c=>`<path d="M40 40h20a10 10 0 0 1 10 10v38a10 10 0 0 1-10 10H40a10 10 0 0 1-10-10V50a10 10 0 0 1 10-10z" fill="none" stroke="${c}" stroke-width="7"/><path d="M68 54l-10 14" stroke="#fff" stroke-width="3"/>`
+};
+const kSvg=k=>`<svg viewBox="0 0 100 100"><circle cx="50" cy="16" r="11" fill="none" stroke="#b8bcc6" stroke-width="4"/><path d="M50 27v14" stroke="#b8bcc6" stroke-width="3"/>${shape[k.s](k.col)}</svg>`;
+const why={el:[['24/7','Άμεση ανταπόκριση','Είμαστε εκεί όταν μας χρειάζεστε, μέρα ή νύχτα.'],['Pro','Τεχνογνωσία','Σύγχρονες κλειδαριές, immobilizer, θωρακισμένες πόρτες.'],['100%','Διακριτικότητα','Σεβόμαστε το σπίτι, το όχημα και την ιδιωτικότητά σας.'],['Xhorse','Εξοπλισμός ακριβείας','Επαγγελματικά μηχανήματα για τέλειο αποτέλεσμα.']],
+ en:[['24/7','Fast response','We\'re there when you need us, day or night.'],['Pro','Expertise','Modern locks, immobilizers, armored doors.'],['100%','Discretion','We respect your home, your vehicle and your privacy.'],['Xhorse','Precision equipment','Professional machines for a perfect result.']]};
+const rev=[1,2,3];
+const R={el:['Εδώ θα εμφανίζεται η κριτική ενός πραγματικού πελάτη σας.','Όνομα πελάτη','Google'],en:['A real customer review will appear here.','Customer name','Google']};
+
+const $=id=>document.getElementById(id);
+let L='el',cat='all';
+try{L=localStorage.getItem('lang')||'el'}catch(e){}
+const orig={};document.querySelectorAll('[data-t]').forEach(e=>orig[e.dataset.t]=e.innerHTML);
+
+function render(){
+ const i=L==='en'?1:0;
+ $('svcGrid').innerHTML=svc.map(s=>`<div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24">${s.i}</svg></div><h3>${s[L][0]}</h3><p>${s[L][1]}</p></div>`).join('');
+ $('steps').innerHTML=steps.map((s,n)=>`<div class="step"><b>${n+1}</b><div><h3>${s[L][0]}</h3><p>${s[L][1]}</p></div></div>`).join('');
+ $('keys').innerHTML=kinds.map(k=>`<div class="kcard">${keyArt[k.a]}<h3>${k[L][0]}</h3><p>${k[L][1]}</p></div>`).join('');
+ $('brands').innerHTML=brands.map(b=>`<span>${b}</span>`).join('');
+ $('filters').innerHTML=Object.entries(cats).map(([k,v])=>`<button data-c="${k}" aria-pressed="${k===cat}">${v[i]}</button>`).join('');
+ drawGal();
+ $('whyG').innerHTML=why[L].map(w=>`<div class="rv"><strong>${w[0]}</strong><h3>${w[1]}</h3><p>${w[2]}</p></div>`).join('');
+ $('rlist').innerHTML=rev.map(()=>`<div class="rc rv"><div class="stars">★★★★★</div><p>${R[L][0]}</p><div class="who"><i>?</i><div><b>${R[L][1]}</b><small>${R[L][2]}</small></div></div></div>`).join('');
+ document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t;e.innerHTML=L==='en'&&T.en[k]?T.en[k]:orig[k]});
+ document.documentElement.lang=L;
+ document.title=L==='en'?'Dimou Locksmith Volos':'Κλειδαράδικο Δήμου Βόλος';
+ $('lgEl').setAttribute('aria-pressed',L==='el');$('lgEn').setAttribute('aria-pressed',L==='en');
+ observe();
+}
+function drawGal(){
+ $('gal').innerHTML=kc.map((k,n)=>({k,n})).filter(o=>cat==='all'||o.k.c===cat).map(({k,n},j)=>`<button class="kc" data-n="${n}" style="animation-delay:${j*60}ms"><div class="pic" style="background:${k.bg}">${kSvg(k)}</div><h3>${k[L][0]}</h3><small>${cats[k.c][L==='en'?1:0]}</small></button>`).join('');
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+function observe(){document.querySelectorAll('.rv:not(.in)').forEach((e,n)=>{e.style.transitionDelay=(e.parentElement.children.length>1?[...e.parentElement.children].indexOf(e)*80:0)+'ms';io.observe(e)})}
+
+function setL(l){L=l;try{localStorage.setItem('lang',l)}catch(e){}render()}
+$('lgEl').onclick=()=>setL('el');$('lgEn').onclick=()=>setL('en');
+$('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawGal()};
+$('gal').onclick=e=>{const b=e.target.closest('.kc');if(!b)return;const k=kc[b.dataset.n];$('dpic').style.background=k.bg;$('dpic').innerHTML=kSvg(k);$('dt').textContent=k[L][0];$('dd').textContent=k[L][1];$('dlg').showModal()};
+$('dx').onclick=()=>$('dlg').close();
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+$('menuBtn').onclick=()=>$('nav').classList.toggle('open');
+$('nav').onclick=e=>{if(e.target.tagName==='A')$('nav').classList.remove('open')};
+const top=$('top');const onS=()=>top.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+$('yr').textContent=new Date().getFullYear();
+render();
+}
+</script>
+</body>
+</html>
