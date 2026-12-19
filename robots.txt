@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kleidarasdimouvolos.gr/sitemap.xml
